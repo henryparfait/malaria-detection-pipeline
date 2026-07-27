@@ -1,0 +1,10 @@
+{
+  "class_names": [
+    "Parasitized",
+    "Uninfected"
+  ],
+  "img_size": 224,
+  "preprocessing": "tensorflow.keras.applications.mobilenet_v2.preprocess_input",
+  "threshold": 0.5,
+  "note": "sigmoid output = P(class_names[1]); >=0.5 -> class_names[1], else class_names[0]"
+}

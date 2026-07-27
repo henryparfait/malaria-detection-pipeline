@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+notebook/
+data/train/*
+data/test/*
+*.zip
+.venv

@@ -1,12 +1,4 @@
-"""Self-contained Streamlit app for deployment (Streamlit Cloud).
-
-Loads the model in-process (no separate API), so the whole thing runs
-as a single app on a free host. Covers prediction, data insights
-(static + live), bulk upload, and one-click retraining.
-
-Local development still uses the FastAPI backend + ui/app.py; this
-file is the deployment entrypoint and must live at the repo root.
-"""
+"""Self-contained Streamlit app for deployment (Streamlit Cloud)."""
 import os
 import sqlite3
 import sys

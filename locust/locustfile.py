@@ -1,16 +1,4 @@
-"""Locust load test for the malaria detection API.
-
-Floods POST /predict (heavy, runs the model) and GET /health (light)
-so we can record latency and throughput while scaling the API across
-different numbers of Uvicorn worker replicas.
-
-Usage (API must be running first):
-    locust -f locust/locustfile.py --host http://127.0.0.1:8000
-
-Then open http://localhost:8089 and start a run. To point at a
-specific image, set the LOCUST_IMAGE environment variable; otherwise
-the file grabs any image already under test_samples/ or data/train/.
-"""
+"""Locust load test for the malaria detection API."""
 import glob
 import os
 

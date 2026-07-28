@@ -10,7 +10,7 @@ settings.
 ## Live demo
 
 - **Web app:** https://malaria-detection-pipeline-5mkq8jeukdhdvkz9fzkv4l.streamlit.app/
-- **Video demo:** _add your YouTube link here_
+- **Video demo:** https://youtu.be/6kZ6wCPGKoc
 
 > The live app sleeps after inactivity; the first visit may take a
 > few seconds to wake, and the first prediction ~20-30s while the

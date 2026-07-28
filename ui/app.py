@@ -1,9 +1,4 @@
-"""Streamlit UI for the malaria detection pipeline.
-
-Talks to the FastAPI backend (default http://127.0.0.1:8000) and
-covers prediction, data insights (static + live), bulk upload, and
-one-click retraining.
-"""
+"""Streamlit UI for the malaria detection pipeline."""
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.zip
+data/uploads.db
+data/train/*
+data/test/*
+!data/train/.gitkeep
+.DS_Store
